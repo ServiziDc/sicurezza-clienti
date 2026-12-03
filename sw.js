@@ -1,4 +1,4 @@
-const CACHE_VERSION = "sicurezza-clienti-v1";
+const CACHE_VERSION = "sicurezza-clienti-v2";
 const ASSETS = ["./", "index.html", "config.js", "categories.js", "app.js", "manifest.json"];
 
 self.addEventListener("install", e => {
